@@ -1,0 +1,22 @@
+/*
+    Designer:           SongWubing;
+    Create Date:        2026/12/14;
+    Project:            MyBlog;
+    Function:           SheetStyle
+    Position:           animations
+*/
+@charset "utf-8";
+@import url("base.css");
+
+/*=========Opacity==============*/
+@keyframes OPC{
+    from{opacity: 0;}
+    to{opacity:1;}
+}
+
+/*========Left Move==============*/
+@keyframes LEFTMOVE{
+    from{transform: translateX(2vw);}
+    to{transform: translateX(0vw);}
+}
+

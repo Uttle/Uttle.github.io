@@ -1,0 +1,72 @@
+/*
+    Designer:           SongWubing;
+    Create Date:        2026/12/14;
+    Project:            MyBlog;
+    Function:           SheetStyle
+    Position:           Base
+*/
+
+@charset "utf-8";
+:root{
+    --contextfont: #333;
+    /*-----------Defult color----------*/
+    --bg:#cddee77b;
+
+    /*-----------User's color----------*/
+    --usermenu:#333;
+    /*-----------Clock's color----------*/
+    --clock:#ffffff75;
+    /*-----------Nav's color----------*/
+    --navbarcolor: #f29e9ee9;
+    --navfontcolor: #ebebeb;
+    --navhovercolor:#0084ff;
+    --navshadow:#4ed1ee;
+    --navshadow2:rgba(0, 0, 0, 0.182);
+    /*-----------Side's color-----------*/
+    --sidefont:#534f4f;
+    --sidebg:#cfcacab7;
+    --ahover:#444;
+    --fonthover:#ffffff;
+    /*-----------content's color-----------*/
+    --contentbg:#ffffff;
+    --contentshaow:#c6c6c6af;
+
+    /*-----------Rside's color-----------*/
+    --Rsidebg:#cbcbcb00;
+    --Rsidefont:#b1b1b1;
+
+
+    /*----------animation cruve-----------*/
+    --ease-soft:cubic-bezier(0.23,1,0.32,1);
+    --ease-expo:cubic-bezier(0.22,1,0.36,1);
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: var(--navfontcolor);
+}
+
+div{
+    margin-top: 10px;
+    display: block;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    zoom:1.40;
+    background:var(--bg);
+    z-index: 0;
+    overflow-y: auto; 
+    overflow-x:hidden;
+    scrollbar-width: none; 
+    -ms-overflow-style: none; 
+}
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+

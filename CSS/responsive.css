@@ -1,0 +1,33 @@
+/*
+    Designer:           SongWubing;
+    Create Date:        2026/12/14;
+    Project:            MyBlog;
+    Function:           SheetStyle
+    Position:           responsive
+*/
+@import url("components.css");
+
+/*-----------res on 800px-----------------*/
+@media screen and (max-width:800px) {
+    .UserPro img{width:5vw; height:5vw;}
+    .Navigation{height: 30px;}
+    .pullmenu{font-size: 2vw;}
+}
+/*-----------res on 1280px-----------------*/
+
+/*Font size Setting*/
+@media screen and (max-width:1280px) {
+    .NaviTitle a{display: none;}
+    .pullmenu{display: block;position: static;}
+    .Navigation{padding: 0;}
+    .NaviTitle {font-size: 1vw;}
+    .content{float:none;width: 100%;margin-top: 0;border-radius: 0 10px;}
+    .sidemenu{float:none;width: 100%;display: none;animation: none;opacity: 1;}
+    .container{margin-top: 0;}
+    .rightside{float:none;width: 100%;color:#ffffff}
+}
+
+/*-----------res on 1920px----------------*/
+@media screen and (max-width:1920px) {
+    .NaviTitle {font-size: 0.8vw;}
+}

@@ -1,0 +1,189 @@
+/*
+    Designer:           SongWubing;
+    Create Date:        2026/12/14;
+    Project:            MyBlog;
+    Function:           SheetStyle
+    Position:           components
+*/
+@charset "utf-8";
+@import url("base.css");
+@import url("animations.css");
+@import url("responsive.css");
+@import url("pages.css");
+
+/**************************Navigation Partion*****************/
+.bg{
+    margin-top: 0;
+    position: fixed;
+    display: flex;
+    z-index: -10;
+    width: 100%;
+    height: 100%;
+    filter: blur(5px);
+}
+
+/**************************Navigation Partion*****************/
+.Navigation{
+    display: flex;  
+    align-items: center;
+    overflow: hidden;
+    padding-left: 1em;
+    padding-right: 1em;
+    width: 100%;
+    height: 1.44vw;
+    text-align: left;
+    background-color: var(--navbarcolor);
+    box-shadow: 0 2px 20px var(--navshadow2);
+    margin-top: 0;
+}
+
+
+.NaviTitle{
+    display: block;
+    font-size: 1em; 
+    text-transform: uppercase;
+    /* animation: LEFTMOVE 1s var(--ease-soft) 0.3s forwards; */
+
+}
+
+.NaviTitle a{
+    display:inline-block;
+    margin-left: 1.5em;
+    opacity: 0;
+    animation: OPC 1s var(--ease-soft) 0.3s forwards;
+
+}
+
+.NaviTitle a:hover{
+    color: var(--navhovercolor);
+    text-shadow: 0em 0.7em 0.7em var(--navshadow);
+    font-weight: bold;
+}
+
+
+/*************************User Partion*****************/
+.UserPro{
+    margin-top: 0;
+    text-align: justify;
+    text-align-last: justify;
+}
+
+
+.Userleftsetting{
+    width:10em;
+    height: auto;
+}
+
+.Userrightsetting{
+    position:fixed;
+    text-align: center;
+    z-index: 100;
+    right: 1vw;
+    top:1vw;
+    width:5em;
+    height:5em;
+    border-radius: 50%;
+    overflow: hidden;
+    object-fit: cover;
+    box-shadow: 3px 2px 10px #0000005e;
+}
+
+.dropmenu{
+    position:fixed;
+    text-align: center;
+    z-index: 99;
+    right: 2vw;
+    top:1vw;
+}
+/*********************User's time**************/
+.clock{
+    display: block;
+    text-align: center;
+    color:var(--clock);
+    font-size: smaller;
+    margin-top: 1px;
+}
+
+/********************Middile Partion*************/
+.container{
+    margin: 10px auto;
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.row {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1280px;
+    overflow: hidden;
+}
+
+/**********************Sidemenu*****************/
+.sidemenu{
+    margin-top: 0;
+    float: left;
+    overflow: hidden;
+    background: var(--sidebg);
+    margin-right: 1%;
+    width: 8%;
+    opacity: 0;
+    box-shadow: 3px 2px 10px #0000005e;
+    animation: OPC 1s var(--ease-soft) 1s forwards;
+}
+
+.sidemenu a{
+    color: var(--sidefont);
+    font-size: 1em;
+    display: block;
+    text-align: center;
+}
+
+.sidemenufix{
+    position: fixed;
+}
+
+.sidemenu a:hover{
+    background:var(--ahover);
+    color:var(--fonthover);
+    box-shadow: 0.2px 0 20px var(--navshadow);
+    font-weight: bold;
+}
+
+.pullmenu{
+    display: none;
+    position: absolute;
+    margin: 0 auto;
+    font-size: 1vw;
+}
+/***********************Content*****************/
+.content{
+    overflow: hidden;
+    width: 76%;
+    max-height: 1200px;
+    margin-top: 0;
+    margin-right: 1%;
+    padding-left: 10px;
+    padding-right: 10px;
+    display: block;
+    float: left;
+    background: var(--contentbg);
+    box-shadow: 0.2px 0.2px 5px #cccccc5e;
+    border-radius: 8px;
+    opacity: 0;
+    animation: OPC 1s var(--ease-soft) 1.3s forwards;
+}
+
+/***********************Right Side Menu*****************/
+.rightside{
+    margin-top: 0;
+    display: block;
+    float: left;
+    width: 10%;
+    font-size: 1em;
+    background: var(--Rsidebg);
+    color:var(--Rsidefont);
+    text-align: left;
+    opacity: 0;
+    animation: OPC 1s var(--ease-soft) 1s forwards;
+}

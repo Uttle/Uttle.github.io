@@ -1,0 +1,62 @@
+/*
+    Designer:           SongWubing;
+    Create Date:        2026/12/14;
+    Project:            MyBlog;
+    Function:           SheetStyle
+    Position:           Page
+*/
+
+@charset "utf-8";
+
+/*Defult Setting for Context*/
+.content p{
+
+};
+
+.content h1{
+
+};
+
+.content h2{
+
+};
+
+.content h3{
+
+};
+
+.content img{
+    width: 1000px;
+    height: 200px
+};
+
+.content div{
+
+}
+
+
+/*==========================Picture===================*/
+.Picture{
+    margin-top: 0;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+.Picture img{
+    margin: 0 auto;
+    box-shadow: 4px 4px #c9c8c8;
+    border-radius: .4em;
+    margin: 25px 2%;
+    width: 200px;
+}
+
+.homep2{    
+    
+}
+
+
+
+
