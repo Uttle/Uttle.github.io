@@ -9,20 +9,11 @@
 @charset "utf-8";
 
 /*Defult Setting for Context*/
+
 .content p{
-
-};
-
-.content h1{
-
-};
-
-.content h2{
-
-};
-
-.content h3{
-
+    font-size: 1em;
+    margin-top: 0;
+    margin-bottom: 0.1em;
 };
 
 .content img{
@@ -31,10 +22,21 @@
 };
 
 .content div{
-
+    margin-top: 0;
+}
+.content a{
+    margin-top: 0;
+    margin-bottom: 0;
+    display: inline-block;
+    color: var(--content_a);
+    margin-left: 2em;
+    font-size: 0.75em;
 }
 
-
+.content a:hover{
+    color:var(--contentahover);
+    font-weight: bold;
+}
 /*==========================Picture===================*/
 .Picture{
     margin-top: 0;

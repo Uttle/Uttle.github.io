@@ -11,6 +11,12 @@
 @import url("responsive.css");
 @import url("pages.css");
 
+/**************************Log*****************/
+.log{
+    height: 3em;
+    width: auto;
+    margin: 0 auto;
+}
 /**************************Navigation Partion*****************/
 .bg{
     margin-top: 0;
@@ -119,6 +125,7 @@
     overflow: hidden;
 }
 
+
 /**********************Sidemenu*****************/
 .sidemenu{
     margin-top: 0;
@@ -156,9 +163,25 @@
     margin: 0 auto;
     font-size: 1vw;
 }
+/**********************Smallmenu*****************/
+.Smallmenu{
+    background: var(--smallmenu);
+    display: flex;
+    margin-top: 0;
+    display: none;
+}
+.Smallmenu a{
+    margin: 0 auto;
+}
+.Smallmenu a:hover{
+    background: none;
+    box-shadow: none;
+    color:var(--smallmenufont);
+}
+
 /***********************Content*****************/
 .content{
-    overflow: hidden;
+    overflow: auto;
     width: 76%;
     max-height: 1200px;
     margin-top: 0;

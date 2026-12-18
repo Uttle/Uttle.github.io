@@ -25,6 +25,7 @@
     .sidemenu{float:none;width: 100%;display: none;animation: none;opacity: 1;}
     .container{margin-top: 0;}
     .rightside{float:none;width: 100%;color:#ffffff}
+    .Smallmenu{display: flex;}
 }
 
 /*-----------res on 1920px----------------*/

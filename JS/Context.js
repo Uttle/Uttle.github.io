@@ -30,6 +30,7 @@ export const sidemenus = {
         <a href="#/library/librp2">CS</a>
         <a href="#/library/librp3">ECO</a>
         <a href="#/library/librp4">My eassy</a>
+        <a href="#/library/librp5">Courses</a>
     `,      
     about:() => `
         <a href="#/about/aboutp1">This Web</a>
@@ -111,7 +112,7 @@ export const informationpage = {
 export const librarypage = {
     librp1: () => `
     <div>
-        <h2>数学学习</h2>
+        <content-h6>数学学习</content-h6>
         <ul>
             <li>分析学</li>
             <li>代数学</li>
@@ -128,7 +129,38 @@ export const librarypage = {
         <p>Building..........</p>
     `,
     librp4:()=>`
-        <p>Building..........</p>
+        <content-h6>Math</content-h6>
+        <p>Analysis</p>
+        <nav>
+            <div><a href="https://blog.csdn.net/2302_81965466/article/details/142992687?spm=1001.2014.3001.5501" target="_blank" alt="404">Taylor thoery.</a></div>
+        </nav>
+        <p>Math of High Education</p>
+        <nav>
+            <div><a href="https://blog.csdn.net/2302_81965466/article/details/141183511?spm=1001.2014.3001.5501" target="_blank" alt="404">同济（第六版）内容总结.</a></div>
+        </nav>
+    `,
+    librp5:()=>`
+        <content-h6>Here have some courses</content-h6>
+        <p>Common Course:</p>
+        <nav>
+            <div><a href="https://www.runoob.com/" target="_blank" alt="404">RUNOOB.</a></div>
+            <div><a href="https://www.jyshare.com/" target="_blank" alt="404">JYSHARE.</a></div>
+            <div><a href="https://www.w3schools.com/js/js_htmldom.asp" target="_blank" alt="404">W3schools.</a></div>
+        </nav>
+        <p>Web/JS/CSS:</p>
+        <nav>
+            <div><a href="https://hexo.io/zh-cn/docs/github-pages" target="_blank" alt="404">Build your Web</a></div>
+        </nav>
+        <p>Java:</p>
+        <nav>
+            <div><a href="https://www.runoob.com/" target="_blank" alt="404">RUNOOB.</a></div>
+            <div><a href="https://www.oracle.com/" target="_blank" alt="404">Oracle.</a></div>
+        </nav>
+        <p>CS Core Courses:</p>
+        <nav>
+            <div><a href="https://csguide.cn/" target="_blank" alt="404">North Star</a></div>
+            <div><a href="https://teachyourselfcs.com/" target="_blank" alt="404">Csguide(Techyourself)</a></div>
+        </nav>
     `,
 };
 
