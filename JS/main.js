@@ -7,7 +7,7 @@
 */
 console.log("main");
 import {router} from './router.js';
-import {pullsidemenu} from './menu.js';
+import {pullsidemenu} from './Menu.js';
 import {time} from './time.js';
 import {customforcontent} from './customtitle.js';
 //Change Context
